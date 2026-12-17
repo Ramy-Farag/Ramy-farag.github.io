@@ -15,7 +15,7 @@ body{margin:0;background:var(--paper);color:var(--text);font:1rem/1.6 DM,Arial,s
 h1,h2,h3,h4,figure,p,ol{margin:0}
 h1,h2,h3,h4{color:var(--ink);font-weight:400;text-wrap:balance}
 h1,h2{font-family:var(--serif);line-height:1.09}
-h1{font-size:clamp(4.25rem,6.5vw,5.95rem);letter-spacing:-.056em;margin:.11em 0 .22em}
+h1{font-size:clamp(3.5rem,5.35vw,4.6rem);letter-spacing:-.056em;margin:.11em 0 .22em}
 h2{font-size:clamp(2.3rem,3.15vw,3.1rem);letter-spacing:-.046em}
 h3{font-size:1.35rem;line-height:1.34;font-weight:700;letter-spacing:-.035em}
 h4{font-size:1.125rem;line-height:1.35;letter-spacing:-.028em;font-weight:700}
@@ -52,11 +52,19 @@ nav a[aria-current]::after,nav a:hover::after{transform:scaleX(1)}
 #menu-btn,.night,[data-theme=dark] .day{display:none}
 [data-theme=dark] .night{display:block}
 /* Introduction */
-.intro{display:grid;grid-template-columns:1fr 1.08fr;column-gap:6%;align-items:center;padding:clamp(52px,5.25vw,80px) 0 clamp(50px,4.65vw,72px)}
-.identity{grid-area:1/1;align-self:end}
+.intro{
+  display:grid;
+  grid-template-columns:clamp(9rem,14vw,12rem) minmax(0, .9fr) minmax(0, 1.1fr);
+  grid-template-areas:"portrait identity bio" "portrait actions bio";
+  column-gap:3.5%;align-items:center;padding:clamp(52px,5.25vw,80px) 0 clamp(50px,4.65vw,72px)
+}
+.portrait{grid-area:portrait;width:100%;aspect-ratio:1;overflow:hidden;border-radius:50%;background:var(--wash)}
+/* Frame the left side of the landscape photo around the face. */
+.portrait img{display:block;width:190%;height:auto;max-width:none}
+.identity{grid-area:identity;align-self:end}
 .identity h1{margin-bottom:0}
-.intro .actions{grid-area:2/1;align-self:start}
-.bio{grid-area:1/2/3/3}
+.intro .actions{grid-area:actions;align-self:start;flex-wrap:wrap}
+.bio{grid-area:bio}
 .kicker,.category,.eyebrow,.history span{color:var(--accent);font:400 .85rem/1.55 Mono,monospace;letter-spacing:.09em;text-transform:uppercase}
 .kicker{display:flex;align-items:center;gap:.85rem;font-size:.875rem;letter-spacing:.096em}
 .kicker:before{content:"";height:2px;width:34px;background:var(--accent)}
@@ -144,8 +152,13 @@ dialog::backdrop{background:#02151288;backdrop-filter:blur(4px)}
 pre{margin:1.3rem 0 0;background:var(--wash);border-radius:9px;padding:1rem;max-height:42vh;overflow:auto;white-space:pre-wrap;font:400 .865rem/1.62 Mono,monospace;overflow-wrap:anywhere}
 #notice{position:fixed;bottom:1.1rem;left:50%;transform:translateX(-50%);background:#133835;color:white;padding:.65rem 1.05rem;border-radius:8px;z-index:98;font-size:.94rem}
 #notice:empty{display:none}
+@media(min-width:981px) and (max-width:1240px){
+  .intro .actions{gap:1rem}
+  .intro .profiles{gap:.7rem}
+  .intro .primary{padding-inline:.95rem}
+}
 @media(max-width:1150px){
-  .wrap{width:89%}.intro{column-gap:4%;grid-template-columns:1fr 1fr}
+  .wrap{width:89%}.intro{column-gap:3%;grid-template-columns:14vw minmax(0, .94fr) minmax(0, 1.06fr)}
   .kicker{font-size:.81rem}.bio>p:not(.kicker){font-size:1.08rem}.actions{gap:1.25rem;margin-top:1.5rem}
   .profiles{gap:.8rem}.paper{grid-template-columns:64px 1fr 190px;gap:12px}
 }
@@ -158,7 +171,12 @@ pre{margin:1.3rem 0 0;background:var(--wash);border-radius:9px;padding:1rem;max-
   .filters{flex-wrap:wrap}.tabs button{font-size:.925rem;padding:8px 11px}
   .search{width:220px}.tools{margin-left:1.6rem}.tools:before{margin-right:1rem}
   .work-title{font-size:1.36rem}.category{font-size:.79rem}
-  .intro{padding:3.3rem 0}.bio>p:not(.kicker){font-size:1.05rem}
+  .intro{
+    padding:3.3rem 0;grid-template-columns:21% 1fr;column-gap:5%;
+    grid-template-areas:"portrait identity" "portrait bio" ". actions"
+  }
+  .portrait{align-self:start}
+  .bio{margin-top:1.05rem}.bio>p:not(.kicker){font-size:1.05rem;max-width:none}
   .work p{font-size:1rem}.actions{gap:.95rem}.profiles{gap:.55rem}
   .identity h1{font-size:3.72rem}.intro .primary{padding-inline:.9rem}.background{gap:6%}
   .paper{grid-template-columns:59px 1fr}.pub-actions{grid-column:2;margin-left:0;gap:1.55rem}.paper h3{font-size:1.15rem}
@@ -169,7 +187,9 @@ pre{margin:1.3rem 0 0;background:var(--wash);border-radius:9px;padding:1rem;max-
   #menu-btn{display:flex;margin-right:-8px}#theme{margin-right:3px}.tools:before{display:none}
   nav{display:none;position:absolute;top:100%;left:0;width:100%;flex-direction:column;align-items:flex-start;background:var(--paper);box-shadow:0 12px 18px #142a1f0a;border-bottom:1px solid var(--border);padding:.65rem max(5.5%,calc(50vw - 332px)) 1.7rem;gap:.32rem}
   nav.open{display:flex}nav a{padding:10px 0}
-  .intro{display:block;padding:3rem 0 2.8rem}.identity h1{font-size:clamp(3.3rem,10vw,5rem);margin:.16em 0 .32em}
+  .intro{padding:3rem 0 2.8rem;grid-template-columns:22% 1fr;grid-template-areas:"portrait identity" "bio bio" "actions actions"}
+  .identity{align-self:center}.identity h1{font-size:clamp(3.3rem,10vw,5rem);margin:.11em 0 0}
+  .bio{margin-top:1.55rem}
   .bio>p:not(.kicker){font-size:1.14rem;max-width:none}.kicker{font-size:.84rem}
   .profiles{gap:1rem}.actions{gap:1.4rem}
   .work .work-title{font-size:1.42rem}.thumb img{aspect-ratio:1.75}
@@ -182,11 +202,11 @@ pre{margin:1.3rem 0 0;background:var(--wash);border-radius:9px;padding:1rem;max-
   .history p+p{margin-top:.35rem}footer .wrap{gap:.5rem;font-size:.875rem}
 }
 @media(max-width:590px){
-  .wrap{width:89.5%}.intro{padding:2.4rem 0 2.25rem}
+  .wrap{width:89.5%}.intro{padding:2.4rem 0 2.25rem;grid-template-columns:25% minmax(0,1fr);column-gap:4.5%}
   .profiles{gap:.68rem}.actions{gap:1.12rem}.profiles:before{margin-right:.13rem}
   .primary{font-size:.94rem;gap:.5rem;min-height:46px}
-  .kicker{font-size:.76rem;letter-spacing:.067em;gap:.65rem}.kicker:before{width:25px}
-  .identity h1{font-size:clamp(3.05rem,13vw,4.25rem);margin:.17em 0 .32em}
+  .kicker{font-size:clamp(.7rem,3.05vw,.83rem);letter-spacing:.055em}.kicker:before{display:none}
+  .identity h1{font-size:clamp(2.12rem,11.35vw,4rem)}
   .bio>p:not(.kicker){font-size:1.066rem;line-height:1.55;letter-spacing:-.012em}
   .block,#research{padding-block:2.45rem 3rem}
   h2{font-size:clamp(1.95rem,7.3vw,2.25rem)}#research .section-head a{display:none}
