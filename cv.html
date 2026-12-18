@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ramy Farag — Curriculum Vitae</title>
+  <meta name="description" content="Ramy Farag’s CV, including work on medical imaging and computer vision, teaching, education, publications, and service.">
+  <link rel="icon" href="assets/rf.svg">
+  <link rel="alternate" type="application/pdf" href="Ramy-Farag-CV.pdf" title="Ramy Farag’s CV (PDF)">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="cv.css">
+  <script>try{if(localStorage.getItem('rf-theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
+</head>
+<body id="top">
+<svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="download" viewBox="0 0 24 24"><path d="M4 15v4a1.4 1.4 0 0 0 1.4 1.4h13.2A1.4 1.4 0 0 0 20 19v-4M12 3v12m-4.7-4.6 4.7 4.7 4.7-4.7"/></symbol>
+  <symbol id="moon" viewBox="0 0 24 24"><path d="M20.9 14.05A9.15 9.15 0 0 1 10 3.1a9.1 9.1 0 1 0 10.9 10.95Z"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v2.2M12 21v2M1 12h2m18 0h2M4.2 4.2l1.5 1.5m12.7 12.7 1.4 1.4M4.2 19.8l1.5-1.5M18.4 5.6l1.4-1.4"/></symbol>
+</svg>
+<a class="skip" href="#cv">Skip to CV</a>
+<header class="site-header">
+  <div class="cv-wrap bar">
+    <a href="./" class="logo" aria-label="Ramy Farag, home">RF<span>.</span></a>
+    <a class="home" href="./">Home</a>
+    <a class="primary" href="Ramy-Farag-CV.pdf" download="Ramy-Farag-CV.pdf"><svg aria-hidden="true"><use href="#download"/></svg>Download PDF</a>
+    <button id="theme" hidden type="button" class="icon-btn" aria-label="Switch to dark mode"><svg class="day" aria-hidden="true"><use href="#moon"/></svg><svg class="night" aria-hidden="true"><use href="#sun"/></svg></button>
+  </div>
+</header>
+<main class="cv-wrap cv-grid" id="cv">
+  <div class="cv-intro">
+    <p class="kicker">Curriculum vitae</p>
+    <h1>Ramy Farag</h1>
+    <div class="cv-contact">
+        <span>Columbia, MO</span>
+        <a href="mailto:rmf3mc@umsystem.edu">rmf3mc@umsystem.edu</a>
+        <a href="https://www.linkedin.com/in/ramy-farag">LinkedIn</a>
+        <a href="https://scholar.google.com/citations?user=phTfJK4AAAAJ&amp;hl=en">Google Scholar</a>
+    </div>
+    <p class="summary">Computer vision researcher and PhD candidate in Computer Engineering at the University of Missouri. I’m interested in designing AI systems for healthcare. My work includes detecting COVID-19 in chest CT scans and developing a vision system for retinal prostheses.</p>
+  </div>
+  <aside>
+    <div class="toc" role="navigation" aria-label="CV sections">
+      <p class="eyebrow">On this page</p>
+      <div class="toc-links">
+        <a href="#research">Research experience</a>
+        <a href="#teaching">Teaching experience</a>
+        <a href="#education">Education</a>
+        <a href="#publications">Selected publications</a>
+        <a href="#earlier">Earlier experience</a>
+        <a href="#skills">Technical skills</a>
+        <a href="#service">Honors &amp; professional service</a>
+      </div>
+    </div>
+  </aside>
+  <div class="cv-sections">
+    <section id="research" aria-labelledby="research-title">
+      <h2 id="research-title">Research experience</h2>
+      <div class="role"><h3>Research Assistant, University of Missouri</h3><span>Aug 2021 – Present</span></div>
+      <p class="place">Vision-Guided and Intelligent Robotics Laboratory (ViGIR), Columbia, MO</p>
+      <h4>Medical imaging</h4>
+      <ul>
+        <li>Co-developed <strong>EfficientNet-SAM</strong> to detect COVID-19 in chest CT scans using spatial attention and voting across slices. Our team scored <strong>93.63% macro-F1</strong> in the CVPR 2024 COV19D challenge, 1.26 points behind the winner, with less than half the training data.</li>
+      </ul>
+      <h4>Image segmentation and classification</h4>
+      <ul>
+        <li>Developed <strong>AdaptNet</strong>, a leaf vein segmentation decoder that combines deformable and atrous convolutions. Used neural architecture search to tune layer widths, reaching <strong>82.46% mIoU</strong> with about half the parameters of a DenseNet161 U-Net.</li>
+        <li>Built <strong>XMNet</strong> for fine-grained classification and segmentation using multi-scale attention and an Optuna-tuned XGBoost classifier. Outperformed InternImage by up to <strong>7.3 mIoU points</strong> on leaf vein segmentation.</li>
+      </ul>
+      <h4>Vision–language models</h4>
+      <ul>
+        <li>Co-developed a <strong>weak supervision</strong> method that combines labels from seven vision–language models. On Hateful Memes, a classifier trained on these labels achieved <strong>0.66 F1</strong>, compared with 0.50 for majority voting.</li>
+        <li>Compared three <strong>zero-shot</strong> approaches to detecting ephemeral gullies in aerial imagery. Qwen2-VL-72B achieved <strong>0.790 F1</strong> for the gully class, compared with 0.668 for CLIP.</li>
+      </ul>
+      <h4>Robotic perception and control</h4>
+      <ul>
+        <li>Co-authored <a href="https://arxiv.org/abs/2511.14970">EGSA-PT</a>, a study of how to segment transparent objects and estimate their depth from one image. Edge-guided attention improved depth accuracy over MODEST on Syn-TODD and ClearPose.</li>
+        <li>Co-authored an <strong>inverse kinematics</strong> study comparing five architectures on datasets covering <strong>20 robot arms</strong>. A single model generalized to unseen arms with position errors below 1 mm and orientation errors below 1°.</li>
+      </ul>
+    </section>
+    <section id="teaching" aria-labelledby="teaching-title">
+      <h2 id="teaching-title">Teaching experience</h2>
+      <div class="role"><h3>Teaching Assistant, University of Missouri</h3><span>Spring 2023 – Present</span></div>
+      <ul>
+        <li>Lead Real-Time Embedded Computing labs on scheduling, interprocess communication, and MQTT. Evaluated Zephyr RTOS and BeagleBone AI-64 for lab exercises.</li>
+      </ul>
+    </section>
+    <section id="education" aria-labelledby="education-title">
+      <h2 id="education-title">Education</h2>
+      <ul class="entries">
+        <li><div class="role"><h3>University of Missouri</h3><span>Expected July 2027</span></div><p>PhD in Computer Engineering, GPA 4.0</p></li>
+        <li><div class="role"><h3>Cairo University</h3><span>2017</span></div><p>MS in Electrical Power and Machines Engineering, GPA 3.6</p></li>
+        <li><div class="role"><h3>Helwan University</h3><span>2014</span></div><p>BS in Mechatronics Engineering, ranked 1st of 95</p></li>
+      </ul>
+    </section>
+    <section id="publications" aria-labelledby="publications-title">
+      <h2 id="publications-title">Selected publications</h2>
+      <ol class="entries pubs">
+        <li><div class="paper-details"><strong>CVPPA at ECCV 2026</strong><span>First author, extended abstract</span></div><a href="https://cvppa2026.github.io/proceedings#extended-abstracts">Adaptive Deformable Features for Leaf Vein Segmentation</a></li>
+        <li><div class="paper-details"><strong>IROS 2025</strong><span>Second author</span></div><a href="https://doi.org/10.1109/IROS60139.2025.11247508">LBE-DDIK: Is One Model Good Enough to Learn-By-Example the Inverse Kinematics of Multiple Serial Robots?</a></li>
+        <li><div class="paper-details"><strong>CVPR Workshops 2025, FGVC</strong><span>Equal contribution</span></div><a href="https://openaccess.thecvf.com/content/CVPR2025W/FGVC/papers/Tousi_Combining_Vision-Language_Models_and_Weak_Supervision_for_Nuanced_Vision_Classification_CVPRW_2025_paper.pdf">Combining Vision-Language Models and Weak Supervision for Nuanced Vision Classification Tasks</a></li>
+        <li><div class="paper-details"><strong>WACV Workshops 2025, GeoCV</strong><span>Equal contribution</span></div><a href="https://openaccess.thecvf.com/content/WACV2025W/GeoCV/papers/Tousi_A_Zero-Shot_Learning_Approach_for_Ephemeral_Gully_Detection_from_Remote_WACVW_2025_paper.pdf">A Zero-Shot Learning Approach for Ephemeral Gully Detection from Remote Sensing using Vision Language Models</a></li>
+        <li><div class="paper-details"><strong>IROS 2024</strong><span>Second author</span></div><a href="https://vigir.missouri.edu/Publications/pdf/IROS_2024_Jacket.pdf">Inverse Kinematics of Robotic Manipulators Using a New Learning-by-Example Method</a></li>
+        <li><div class="paper-details"><strong>IJCNN 2024</strong><span>First author</span></div><a href="https://doi.org/10.1109/IJCNN60899.2024.10651093">XMNet: XGBoost with Multitasking Network for Classification and Segmentation of Ultra-Fine-Grained Datasets</a></li>
+        <li><div class="paper-details"><strong>CVPR Workshops 2024, DEF-AI-MIA</strong><span>Co-first and corresponding author</span></div><a href="https://openaccess.thecvf.com/content/CVPR2024W/DEF-AI-MIA/papers/Farag_EfficientNet-SAM_A_Novel_EffecientNet_with_Spatial_Attention_Mechanism_for_COVID-19_CVPRW_2024_paper.pdf">EfficientNet-SAM for COVID-19 Detection in Pulmonary CT Scans</a></li>
+      </ol>
+    </section>
+    <section id="earlier" aria-labelledby="earlier-title">
+      <h2 id="earlier-title">Earlier experience</h2>
+      <div class="role"><h3>Teaching Assistant, Helwan University</h3><span>Jun 2015 – May 2021</span></div>
+      <p class="place">Department of Mechatronics Engineering, Cairo, Egypt</p>
+      <ul>
+        <li>Built a neural network that estimates <strong>6-DoF object poses</strong> for robotic grasping from four object corners in each of two uncalibrated camera views (<a href="https://doi.org/10.1016/j.robot.2021.103847">Robotics and Autonomous Systems, 2021</a>).</li>
+        <li>Developed <strong>Hyper Particle Scouts Optimization</strong> to align camera and robot coordinates. It outperformed standard particle swarm optimization and a genetic algorithm in calibration tests.</li>
+        <li>Designed a visible and infrared imaging system for retinal prostheses and contributed to a data transmission method for implantable optogenetic devices.</li>
+        <li>Taught thermodynamics and interface circuits, led C/C++ tutorials, and helped supervise student projects.</li>
+      </ul>
+      <div class="role"><h3>Visiting Researcher, German University in Cairo</h3><span>Nov 2017 – Mar 2018</span></div>
+      <p class="place">Medical Micro and Nano Robotics Laboratory, Cairo, Egypt</p>
+      <ul>
+        <li>Built a haptic teleoperation system to steer microparticles using electromagnetic actuation and microscope feedback. Kept settling error <strong>below 8 μm</strong> (<a href="https://doi.org/10.1007/978-3-030-58669-0_28">AISI 2020</a>).</li>
+      </ul>
+    </section>
+    <section id="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">Technical skills</h2>
+      <dl>
+        <div><dt>Programming</dt><dd>Python, C/C++, MATLAB, Bash, NumPy, SciPy, pandas</dd></div>
+        <div><dt>Machine learning</dt><dd>PyTorch, OpenCV, OpenMMLab (MMSegmentation, MMDetection, MMCV), TensorFlow, XGBoost, Optuna, scikit-learn</dd></div>
+        <div><dt>Infrastructure</dt><dd>PyTorch DDP, Kubernetes, Docker, Slurm, Linux, Git, Weights &amp; Biases</dd></div>
+      </dl>
+    </section>
+    <section id="service" aria-labelledby="service-title">
+      <h2 id="service-title">Honors &amp; professional service</h2>
+      <dl>
+        <div><dt>Best Paper Award</dt><dd>6-DoF localization with low-cost stereo vision (<a href="https://doi.org/10.1109/ISIE45063.2020.9152567">IEEE ISIE 2020</a>)</dd></div>
+        <div><dt>COV19D challenge</dt><dd>5th place, DEF-AI-MIA Workshop at CVPR 2024</dd></div>
+        <div><dt>Session chair</dt><dd>IEEE Congress on Evolutionary Computation, 2023</dd></div>
+        <div><dt>Peer reviewer</dt><dd>IEEE Access and IEEE Transactions on Artificial Intelligence</dd></div>
+      </dl>
+    </section>
+  </div>
+</main>
+<footer class="cv-wrap"><a href="./">Back to homepage</a><a href="#top">Back to top</a></footer>
+<script>
+const theme = document.getElementById('theme');
+const root = document.documentElement;
+function labelTheme() {
+  theme.setAttribute('aria-label',root.dataset.theme==='dark'?'Switch to light mode':'Switch to dark mode');
+}
+labelTheme();
+theme.hidden=false;
+theme.addEventListener('click',()=>{
+  root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';
+  labelTheme();
+  try{localStorage.setItem('rf-theme',root.dataset.theme)}catch(e){}
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+.cv-wrap{width:min(89%,68rem);margin-inline:auto}
+.bar{gap:1.6rem}
+.home,.toc-links a,footer a{font-weight:500;color:var(--ink)}
+.bar .primary{min-height:43px;font-size:.95rem;padding:.65rem 1rem}
+.cv-grid{
+  display:grid;grid-template-columns:minmax(0,1fr) 14.6rem;
+  column-gap:clamp(3rem,7vw,6rem);
+  grid-template-areas:"intro toc" "sections toc"
+}
+.cv-intro{grid-area:intro;padding-block:clamp(2.6rem,5vw,4rem) 2.5rem}
+.cv-intro h1{margin:.12em 0 .2em}
+.cv-contact{display:flex;align-items:baseline;flex-wrap:wrap;gap:.25rem 1.35rem;font-size:1rem}
+.cv-contact span,.place,.paper-details span{color:var(--secondary)}
+.cv-contact a,.cv-sections a{color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:color-mix(in srgb,var(--accent) 45%,transparent);text-underline-offset:.21em}
+.cv-contact a:hover,.cv-sections a:hover{text-decoration-color:currentColor}
+.summary{font-size:clamp(1.1rem,1.5vw,1.23rem);margin-top:1.4rem;letter-spacing:-.013em;text-wrap:pretty;line-height:1.58}
+aside{grid-area:toc;padding-top:clamp(2.6rem,5vw,4rem)}
+.toc{position:sticky;top:calc(var(--head) + 2rem);border-left:1px solid var(--border);padding-left:1.55rem}
+.toc-links{display:grid;gap:.5rem;margin-top:1rem}
+.toc-links a{display:block;padding:.14rem 0;line-height:1.5}
+.toc-links a:hover,.home:hover,footer a:hover{color:var(--accent);text-decoration:underline;text-underline-offset:4px}
+.cv-sections{grid-area:sections;font-size:1.05rem;line-height:1.62}
+.cv-sections section{border-top:1px solid var(--border);padding-block:2.25rem 2.65rem}
+h2{font-size:clamp(2rem,3vw,2.48rem);margin-bottom:1.45rem}
+h3{font-size:1.18rem;letter-spacing:-.024em;line-height:1.42}
+h4{color:var(--accent);font-size:1.07rem;margin-top:1.45rem}
+strong,dt{font-weight:700;color:var(--ink)}
+.role,.paper-details{display:flex;align-items:baseline;justify-content:space-between;gap:.3rem 1.1rem;flex-wrap:wrap}
+.role span{font:400 .92rem/1.5 Mono,monospace;color:var(--accent)}
+.place{margin-top:.18rem}
+ul{padding-left:1.4em;margin:.6rem 0 0}
+ul li{padding-left:.2rem}
+li::marker{color:var(--accent)}
+li+li{margin-top:.68rem}
+ul+.role{margin-top:1.65rem}
+.entries{list-style:none;margin:0;padding:0}
+.entries li{padding:0}
+.entries li+li{margin-top:1.28rem}
+.paper-details span{font-size:.945rem}
+.pubs a{display:inline-block;line-height:1.53;margin-top:.18rem}
+dl,dd{margin:0}
+dl div{display:grid;grid-template-columns:11.8rem 1fr;gap:.2rem 1rem}
+dl div+div{margin-top:.72rem}
+footer.cv-wrap{display:flex;gap:1rem;justify-content:space-between;border-top:1px solid var(--border);padding:1.6rem 0 2.8rem}
+@media(max-width:960px){
+  .cv-wrap{width:min(89%,46rem)}
+  .cv-grid{display:block}
+  aside{padding:0 0 2rem}
+  .toc{position:static;border:0;padding:0}
+  .toc-links{display:flex;flex-wrap:wrap;gap:.42rem 1.25rem;margin-top:.55rem}
+  .toc-links a{font-size:.95rem;color:var(--accent);text-decoration:underline;text-underline-offset:.19rem}
+  .cv-intro{padding-bottom:1.75rem}
+}
+@media(max-height:510px){.toc{position:static}}
+@media(max-width:630px){
+  .bar{gap:.85rem}
+  .bar .primary{padding:.5rem .75rem;gap:.4rem;font-size:.9rem}
+  .cv-intro h1{font-size:clamp(2.8rem,12vw,4rem)}
+  .cv-intro .kicker{display:flex}
+  .cv-contact{font-size:.95rem;gap:.5rem 1rem}
+  .cv-contact span{width:100%}
+  .role,.paper-details{flex-direction:column;gap:.22rem}
+  .role span{font-size:.875rem}
+  .cv-sections{font-size:1rem}
+  .cv-sections section{padding-block:1.85rem 2rem}
+  h2{margin-bottom:1.2rem}
+  dl div{grid-template-columns:1fr}
+  .toc-links{display:grid;grid-template-columns:1fr 1fr;gap:.38rem .7rem}
+  .toc-links a{font-size:.93rem;padding-block:.3rem}
+  .toc-links a:last-child{grid-column:1/-1}
+  .pubs a{margin-top:.4rem}
+}
+@media(max-width:380px){
+  .bar{gap:.55rem}
+  .bar .primary{padding-inline:.6rem}
+  .bar .primary svg{display:none}
+  .cv-contact a:first-of-type{width:100%}
+}
+@media(max-width:350px){.bar .home{display:none}.bar .primary{white-space:nowrap}}
+@media print{
+  .site-header,aside,footer.cv-wrap,.skip{display:none}
+  .cv-grid{display:block;width:100%}
+  .cv-intro,.cv-sections section{padding-block:1rem}
+  .cv-sections,.summary{font-size:10.5pt;line-height:1.38}
+  h1,h2,h3,h4,.role,.place{break-after:avoid}
+  h2{font-size:19pt;margin-bottom:.6rem}
+  h3{font-size:12pt}
+  li,dl div{break-inside:avoid}
+  :root[data-theme=dark]{--paper:white;--ink:#112b28;--text:#384948;--secondary:#556864;--accent:#006d5c;color-scheme:light}
+}
