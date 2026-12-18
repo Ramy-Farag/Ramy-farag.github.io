@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="244" viewBox="0 0 660 244" role="img" aria-labelledby="title desc">
+  <title id="title">Fixed and adaptive sampling</title>
+  <desc id="desc">Two grids of nine sample points over the same slanted band. The second grid rotates and stretches so its rows follow the band.</desc>
+  <style>@media(max-width:450px){text{font-size:24px}}</style>
+  <defs>
+    <linearGradient id="field" x1="0" y1="0" x2=".94" y2="1">
+      <stop stop-color="#123955"/>
+      <stop offset=".47" stop-color="#07555b"/>
+      <stop offset="1" stop-color="#07363e"/>
+    </linearGradient>
+    <linearGradient id="band" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#078983"/>
+      <stop offset=".52" stop-color="#26b9a0"/>
+      <stop offset="1" stop-color="#5dd7be"/>
+    </linearGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#082730" stop-opacity="0"/>
+      <stop offset="1" stop-color="#06222b" stop-opacity=".99"/>
+    </linearGradient>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="1" fill="#e4fcff" opacity=".27"/>
+    </pattern>
+    <path id="line" d="M-12 160 C62 157 83 153 155 110 S241 51 290 29 Q320 15 352 15"/>
+    <g id="contours" fill="none" stroke="#89e9db" stroke-width="1.1">
+      <use href="#line" y="-48"/>
+      <use href="#line" y="-58"/>
+      <use href="#line" y="-70"/>
+      <use href="#line" y="-84"/>
+      <use href="#line" y="-100"/>
+      <use href="#line" y="-118"/>
+      <use href="#line" y="-138"/>
+      <use href="#line" y="-160"/>
+      <use href="#line" y="52"/>
+      <use href="#line" y="66"/>
+      <use href="#line" y="82"/>
+      <use href="#line" y="100"/>
+      <use href="#line" y="120"/>
+      <use href="#line" y="142"/>
+      <use href="#line" y="166"/>
+    </g>
+    <clipPath id="crop"><rect width="330" height="244"/></clipPath>
+    <g id="scene" clip-path="url(#crop)">
+      <rect width="330" height="244" fill="url(#field)"/>
+      <use href="#contours" opacity=".3"/>
+      <use href="#line" stroke="#179187" stroke-width="78" opacity=".42" fill="none"/>
+      <use href="#line" stroke="url(#band)" stroke-width="59" fill="none"/>
+      <use href="#line" y="-10" stroke="#8ce2c3" stroke-width="2" opacity=".65" fill="none"/>
+      <use href="#line" y="14" stroke="#067973" stroke-width="10" opacity=".5" fill="none"/>
+      <rect width="330" height="244" fill="url(#dots)"/>
+      <rect y="160" width="330" height="84" fill="url(#shade)"/>
+    </g>
+    <circle id="point" r="6.7" fill="#ffe59a" stroke="#0c3039" stroke-width="2.4"/>
+    <g id="square">
+      <path d="M-52 -52H52V52H-52ZM0 -52V52M-52 0H52" stroke="#fff8e4" stroke-width="2" fill="none"/>
+      <use href="#point" x="-52" y="-52"/><use href="#point" y="-52"/><use href="#point" x="52" y="-52"/>
+      <use href="#point" x="-52"/><use href="#point"/><use href="#point" x="52"/>
+      <use href="#point" x="-52" y="52"/><use href="#point" y="52"/><use href="#point" x="52" y="52"/>
+    </g>
+    <g id="aligned">
+      <path d="M-100 -21H100V21H-100ZM0 -21V21M-100 0H100" stroke="#fff8e4" stroke-width="2" fill="none"/>
+      <use href="#point" x="-100" y="-21"/><use href="#point" y="-21"/><use href="#point" x="100" y="-21"/>
+      <use href="#point" x="-100"/><use href="#point"/><use href="#point" x="100"/>
+      <use href="#point" x="-100" y="21"/><use href="#point" y="21"/><use href="#point" x="100" y="21"/>
+    </g>
+  </defs>
+  <use href="#scene"/>
+  <use href="#scene" x="330"/>
+  <path d="M330 0V244" stroke="#ddfff9" opacity=".65" stroke-width="2"/>
+  <use href="#square" transform="translate(165 104)"/>
+  <use href="#aligned" transform="translate(495 104) rotate(-30)"/>
+  <g fill="#f4fefa" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold">
+    <text x="165" y="221">Fixed grid</text>
+    <text x="495" y="221">Adaptive grid</text>
+  </g>
+</svg>

@@ -109,6 +109,21 @@ nav a[aria-current]::after,nav a:hover::after{transform:scaleX(1)}
 .category{display:block;font-size:.8125rem;letter-spacing:.08em;margin:1.21rem 0 .31rem}
 .work-title{font:400 clamp(1.4rem,1.77vw,1.7rem)/1.22 var(--serif);letter-spacing:-.038em;color:var(--ink);display:block;text-wrap:balance;min-height:2.44em}
 .work p{margin-top:.65rem;line-height:1.55;letter-spacing:-.005em}
+/* Static research diagram */
+.sampling{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(1.5rem,3vw,2.8rem);margin-bottom:clamp(2rem,3vw,2.6rem)}
+.sampling img{width:100%;height:auto;display:block;border-radius:13px;pointer-events:none;user-select:none}
+.sampling .category{margin-top:0}
+.sampling .work-title{font-size:clamp(1.65rem,2.35vw,2rem);min-height:0}
+.sampling p{line-height:1.56;letter-spacing:-.005em;margin-top:.55rem;text-wrap:pretty}
+@media(max-width:960px){
+  .sampling{grid-template-columns:1fr;gap:1.1rem}
+  .sampling img{max-width:660px;margin-inline:auto}
+}
+@media(max-width:590px){
+  .sampling{gap:.95rem;margin-bottom:2.2rem}
+  .sampling .work-title{font-size:1.55rem}
+  .sampling p{margin-top:.38rem}
+}
 /* Publication library */
 .filters{gap:1rem;justify-content:space-between;margin:2.15rem 0 1.1rem}
 .tabs{gap:6px;flex-wrap:wrap}
