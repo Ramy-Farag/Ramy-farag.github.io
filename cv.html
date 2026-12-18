@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Ramy Farag — Curriculum Vitae</title>
-  <meta name="description" content="Ramy Farag’s CV, including work on medical imaging and computer vision, teaching, education, publications, and service.">
+  <meta name="description" content="Ramy Farag’s CV covers his research in machine learning and robotics, publications, teaching, education, and professional service.">
   <link rel="icon" href="assets/rf.svg">
   <link rel="alternate" type="application/pdf" href="Ramy-Farag-CV.pdf" title="Ramy Farag’s CV (PDF)">
   <link rel="stylesheet" href="style.css">
@@ -36,7 +36,7 @@
         <a href="https://www.linkedin.com/in/ramy-farag">LinkedIn</a>
         <a href="https://scholar.google.com/citations?user=phTfJK4AAAAJ&amp;hl=en">Google Scholar</a>
     </div>
-    <p class="summary">Computer vision researcher and PhD candidate in Computer Engineering at the University of Missouri. I’m interested in designing AI systems for healthcare. My work includes detecting COVID-19 in chest CT scans and developing a vision system for retinal prostheses.</p>
+    <p class="summary">Machine learning researcher and PhD candidate in Computer Engineering at the University of Missouri. I design efficient neural networks for image segmentation and object detection. I also study how vision–language models can reduce the need for manual image labeling.</p>
   </div>
   <aside>
     <div class="toc" role="navigation" aria-label="CV sections">
@@ -57,10 +57,6 @@
       <h2 id="research-title">Research experience</h2>
       <div class="role"><h3>Research Assistant, University of Missouri</h3><span>Aug 2021 – Present</span></div>
       <p class="place">Vision-Guided and Intelligent Robotics Laboratory (ViGIR), Columbia, MO</p>
-      <h4>Medical imaging</h4>
-      <ul>
-        <li>Co-developed <strong>EfficientNet-SAM</strong> to detect COVID-19 in chest CT scans using spatial attention and voting across slices. Our team scored <strong>93.63% macro-F1</strong> in the CVPR 2024 COV19D challenge, 1.26 points behind the winner, with less than half the training data.</li>
-      </ul>
       <h4>Image segmentation and classification</h4>
       <ul>
         <li>Developed <strong>AdaptNet</strong>, a leaf vein segmentation decoder that combines deformable and atrous convolutions. Used neural architecture search to tune layer widths, reaching <strong>82.46% mIoU</strong> with about half the parameters of a DenseNet161 U-Net.</li>
@@ -75,6 +71,10 @@
       <ul>
         <li>Co-authored <a href="https://arxiv.org/abs/2511.14970">EGSA-PT</a>, a study of how to segment transparent objects and estimate their depth from one image. Edge-guided attention improved depth accuracy over MODEST on Syn-TODD and ClearPose.</li>
         <li>Co-authored an <strong>inverse kinematics</strong> study comparing five architectures on datasets covering <strong>20 robot arms</strong>. A single model generalized to unseen arms with position errors below 1 mm and orientation errors below 1°.</li>
+      </ul>
+      <h4>Medical imaging</h4>
+      <ul>
+        <li>Co-developed <strong>EfficientNet-SAM</strong> to detect COVID-19 in chest CT scans using spatial attention and voting across slices. Our team scored <strong>93.63% macro-F1</strong> in the CVPR 2024 COV19D challenge, 1.26 points behind the winner, with less than half the training data.</li>
       </ul>
     </section>
     <section id="teaching" aria-labelledby="teaching-title">

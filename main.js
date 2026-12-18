@@ -144,7 +144,7 @@ function render(){
   const words=query.value.trim().toLowerCase().split(/\s+/);
   const results=papers.filter(p=>{
     if(topic!=='all'&&!p.topics.includes(topic))return false;
-    const haystack=[p.id,p.authors,p.title,p.venue,p.year,p.doi,p.book,p.heading,p.area,...p.topics,p.topics.includes('medical')?'medical imaging':'',p.topics.includes('vision')?'computer vision':''].join(' ').toLowerCase().replace(/[-–]/g,' ');
+    const haystack=[p.id,p.authors,p.title,p.venue,p.year,p.doi,p.book,p.heading,p.area,...p.topics,p.topics.includes('medical')?'medical imaging':'',p.topics.includes('ml')?'machine learning':''].join(' ').toLowerCase().replace(/[-–]/g,' ');
     return words.every(w=>haystack.includes(w.replace(/[-–]/g,' ')));
   });
   const subset=expand?results:results.slice(0,pageSize);

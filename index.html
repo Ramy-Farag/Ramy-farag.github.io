@@ -3,20 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Ramy Farag — Computer Vision &amp; AI for Healthcare</title>
-  <meta name="description" content="Ramy Farag is a PhD candidate at the University of Missouri studying computer vision with an interest in AI for healthcare. Explore his projects, publications, and CV.">
+  <title>Ramy Farag — Machine Learning &amp; Robotics</title>
+  <meta name="description" content="Ramy Farag is a PhD candidate at the University of Missouri studying machine learning and robotics. Explore his projects, publications, and CV.">
   <meta name="theme-color" content="#fcfdfb">
-  <meta property="og:title" content="Ramy Farag — Computer Vision &amp; AI for Healthcare">
-  <meta property="og:description" content="Ramy Farag’s research in medical imaging, computer vision, and robotics at the University of Missouri.">
+  <meta property="og:title" content="Ramy Farag — Machine Learning &amp; Robotics">
+  <meta property="og:description" content="Ramy Farag’s research in machine learning and robotics at the University of Missouri.">
   <meta property="og:type" content="profile">
   <link rel="icon" href="assets/rf.svg">
   <link rel="preload" href="fonts/fraunces.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="fonts/dm.woff" as="font" type="font/woff" crossorigin>
   <link rel="stylesheet" href="style.css">
   <script>try{if(localStorage.getItem('rf-theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Ramy Farag","jobTitle":"PhD Candidate in Computer Engineering","affiliation":{"@type":"CollegeOrUniversity","name":"University of Missouri"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Cairo University"},{"@type":"CollegeOrUniversity","name":"Helwan University"}],"sameAs":["https://scholar.google.com/citations?user=phTfJK4AAAAJ","https://www.linkedin.com/in/ramy-farag"],"knowsAbout":["Computer vision","Medical imaging","Robotics","Image segmentation","Vision–language models"]}</script>
-  <script defer src="papers.js"></script>
-  <script defer src="main.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Ramy Farag","jobTitle":"PhD Candidate in Computer Engineering","affiliation":{"@type":"CollegeOrUniversity","name":"University of Missouri"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Cairo University"},{"@type":"CollegeOrUniversity","name":"Helwan University"}],"sameAs":["https://scholar.google.com/citations?user=phTfJK4AAAAJ","https://www.linkedin.com/in/ramy-farag"],"knowsAbout":["Machine learning","Robotics","Image segmentation","Vision–language models"]}</script>
+  <script defer src="papers.js?v=2"></script>
+  <script defer src="main.js?v=2"></script>
 </head>
 <body>
 <svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -53,12 +53,12 @@
       <img src="assets/ramy-farag.webp" alt="Ramy Farag" width="1599" height="1200" fetchpriority="high" draggable="false">
     </div>
     <div class="identity">
-      <p class="kicker">Computer Vision &amp; Healthcare AI</p>
+      <p class="kicker">Machine Learning &amp; Robotics</p>
       <h1 id="name">Ramy Farag</h1>
     </div>
     <div class="bio">
       <p>I’m a PhD candidate in Computer Engineering at the <a href="https://missouri.edu/" target="_blank" rel="noopener">University of Missouri</a>, working in the <a href="https://vigir.missouri.edu/" target="_blank" rel="noopener">Vision-Guided and Intelligent Robotics Lab</a> (ViGIR).</p>
-      <p>My research spans medical imaging, image segmentation, and robotic perception. I’m especially interested in designing AI systems for healthcare.</p>
+      <p>I develop machine learning models for image segmentation and robotic perception. I also study how to train image classifiers with fewer hand-labeled examples.</p>
     </div>
     <div class="actions">
         <div class="cv-options">
@@ -76,14 +76,8 @@
     <div class="section-head"><h2 id="research-title">Research highlights</h2><a class="text-link" href="#publications"><svg><use href="#books"/></svg>View publications</a></div>
     <div class="work">
       <article>
-        <div class="thumb"><img width="960" height="480" src="assets/lungs.webp" alt="Illustration of lungs and branching airways" draggable="false"></div>
-        <span class="category">Medical imaging</span>
-        <h3 class="work-title">COVID-19 detection in CT scans</h3>
-        <p>We built EfficientNet-SAM to detect COVID-19 by combining predictions across slices of a chest CT scan.</p>
-      </article>
-      <article>
         <div class="thumb"><img width="960" height="480" src="assets/leaf-veins.webp" alt="Illustration of a green leaf with its branching vein network highlighted in teal on the right" draggable="false"></div>
-        <span class="category">Computer vision</span>
+        <span class="category">Machine learning</span>
         <h3 class="work-title">Leaf vein segmentation with AdaptNet</h3>
         <p>Our decoder combines deformable and atrous convolutions to trace fine veins in leaf images.</p>
       </article>
@@ -99,6 +93,12 @@
         <h3 class="work-title">Mapping erosion from above</h3>
         <p>We use aerial images and language prompts to detect gullies in farmland.</p>
       </article>
+      <article>
+        <div class="thumb"><img width="960" height="480" src="assets/lungs.webp" alt="Illustration of lungs and branching airways" draggable="false"></div>
+        <span class="category">Medical imaging</span>
+        <h3 class="work-title">COVID-19 detection in CT scans</h3>
+        <p>We built EfficientNet-SAM to detect COVID-19 by combining predictions across slices of a chest CT scan.</p>
+      </article>
     </div>
   </section>
   <section class="wrap block" id="publications" aria-labelledby="pub-title">
@@ -106,7 +106,7 @@
     <div class="filters">
       <div class="tabs" role="group" aria-label="Filter publications by topic">
         <button data-topic="all" aria-pressed="true">All</button>
-        <button data-topic="vision" aria-pressed="false">Computer vision</button>
+        <button data-topic="ml" aria-pressed="false">Machine learning</button>
         <button data-topic="robotics" aria-pressed="false">Robotics</button>
         <button data-topic="medical" aria-pressed="false">Medical imaging</button>
       </div>
@@ -124,7 +124,7 @@
         <h3>Academic appointments</h3>
         <ol class="history">
           <li><span>Spring 2023 – Present</span><h4>Teaching Assistant</h4><p>University of Missouri, Columbia</p><p>I lead Real-Time Embedded Computing labs on scheduling, interprocess communication, and MQTT.</p></li>
-          <li><span>Aug 2021 – Present</span><h4>Research Assistant</h4><p>University of Missouri, Columbia</p><p>I study computer vision and robotic perception in the ViGIR Lab.</p></li>
+          <li><span>Aug 2021 – Present</span><h4>Research Assistant</h4><p>University of Missouri, Columbia</p><p>I study machine learning and robotic perception in the ViGIR Lab.</p></li>
           <li><span>Jun 2015 – May 2021</span><h4>Teaching Assistant</h4><p>Helwan University, Cairo</p><p>Mechatronics, stereo vision, and pose estimation for robotic manipulation.</p></li>
           <li><span>Nov 2017 – Mar 2018</span><h4>Visiting Researcher</h4><p>German University in Cairo</p><p>Haptic control of magnetic microparticles in the Medical Micro and Nano Robotics Laboratory.</p></li>
         </ol>
@@ -143,7 +143,7 @@
   </section>
   <section class="contact" id="contact" aria-labelledby="contact-title">
     <div class="wrap">
-      <div><h2 id="contact-title">Get in touch</h2><p>I’m looking for full-time research roles and collaborations in computer vision, especially for healthcare applications.</p></div>
+      <div><h2 id="contact-title">Get in touch</h2><p>I’m interested in full-time research roles and collaborations in machine learning and robotics.</p></div>
       <div class="contact-info">
         <div class="mail-row"><a href="mailto:rmf3mc@umsystem.edu">rmf3mc@umsystem.edu</a><button id="copy-email" class="icon-btn" aria-label="Copy email address" title="Copy email address"><svg><use href="#copy"/></svg></button></div>
         <div class="inline-links"><a href="https://scholar.google.com/citations?user=phTfJK4AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a><a href="https://www.linkedin.com/in/ramy-farag" target="_blank" rel="noopener">LinkedIn</a><a href="cv.html">View CV</a><a href="Ramy-Farag-CV.pdf" download>Download CV</a></div>
