@@ -75,6 +75,6 @@ const papers = [
     id:"stereo",year:2020,key:"farag2020microscale",topics:["ml","robotics"],
     title:"Microscale Precision of 6DOF Localization Rectification of Low-End Stereo Vision Using Deep Learning",
     authors:"Ramy M. A. Farag;Mohamed S. Saad;Hassan M. Emara;Ahmed Bahgat",
-    venue:"IEEE ISIE · Best Paper Award",book:"IEEE 29th International Symposium on Industrial Electronics",pages:"549--554",doi:"10.1109/ISIE45063.2020.9152567"
+    venue:"IEEE ISIE · Best Paper Award (Mechatronics and Robotics 01 session)",book:"IEEE 29th International Symposium on Industrial Electronics",pages:"549--554",doi:"10.1109/ISIE45063.2020.9152567"
   }
 ];
