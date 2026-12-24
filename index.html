@@ -3,20 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Ramy Farag — Machine Learning &amp; Robotics</title>
-  <meta name="description" content="Ramy Farag is a PhD candidate at the University of Missouri studying machine learning and robotics. Explore his projects, publications, and CV.">
+  <title>Ramy Farag — Machine Learning &amp; Healthcare</title>
+  <meta name="description" content="Ramy Farag is a PhD candidate at the University of Missouri researching machine learning and healthcare. Explore his projects, publications, and CV.">
   <meta name="theme-color" content="#fcfdfb">
-  <meta property="og:title" content="Ramy Farag — Machine Learning &amp; Robotics">
-  <meta property="og:description" content="Ramy Farag’s research in machine learning and robotics at the University of Missouri.">
+  <meta property="og:title" content="Ramy Farag — Machine Learning &amp; Healthcare">
+  <meta property="og:description" content="Ramy Farag’s research in machine learning and healthcare at the University of Missouri.">
   <meta property="og:type" content="profile">
   <link rel="icon" href="assets/rf.svg">
   <link rel="preload" href="fonts/fraunces.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="fonts/dm.woff" as="font" type="font/woff" crossorigin>
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=4">
   <script>try{if(localStorage.getItem('rf-theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Ramy Farag","jobTitle":"PhD Candidate in Computer Engineering","affiliation":{"@type":"CollegeOrUniversity","name":"University of Missouri"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Cairo University"},{"@type":"CollegeOrUniversity","name":"Helwan University"}],"sameAs":["https://scholar.google.com/citations?user=phTfJK4AAAAJ","https://www.linkedin.com/in/ramy-farag"],"knowsAbout":["Machine learning","Robotics","Image segmentation","Vision–language models"]}</script>
-  <script defer src="papers.js?v=3"></script>
-  <script defer src="main.js?v=2"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Ramy Farag","jobTitle":"PhD Candidate in Computer Engineering","affiliation":{"@type":"CollegeOrUniversity","name":"University of Missouri"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Cairo University"},{"@type":"CollegeOrUniversity","name":"Helwan University"}],"sameAs":["https://scholar.google.com/citations?user=phTfJK4AAAAJ","https://www.linkedin.com/in/ramy-farag"],"knowsAbout":["Machine learning","Healthcare","Medical imaging","Image segmentation","Vision–language models"]}</script>
+  <script defer src="papers.js?v=4"></script>
+  <script defer src="main.js?v=3"></script>
 </head>
 <body>
 <svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -53,7 +53,7 @@
       <img src="assets/ramy-farag.webp" alt="Ramy Farag" width="1599" height="1200" fetchpriority="high" draggable="false">
     </div>
     <div class="identity">
-      <p class="kicker">Machine Learning &amp; HealthCare</p>
+      <p class="kicker">Machine Learning &amp; Healthcare</p>
       <h1 id="name">Ramy Farag</h1>
     </div>
     <div class="bio">
@@ -75,6 +75,48 @@
   </section>
   <section class="wrap block" id="research" aria-labelledby="research-title">
     <div class="section-head"><h2 id="research-title">Research highlights</h2><a class="text-link" href="#publications"><svg><use href="#books"/></svg>View publications</a></div>
+    <div class="work">
+      <article>
+        <figure>
+          <div class="thumb"><img width="960" height="480" src="assets/lungs.webp" alt="Illustration of lungs and branching airways" draggable="false"></div>
+          <figcaption>AI-generated illustration</figcaption>
+        </figure>
+        <span class="category">Medical imaging</span>
+        <h3 class="work-title">COVID-19 detection in CT scans</h3>
+        <p>With EfficientNet-SAM, we placed <strong>5th of 12 teams</strong> on the official COV19D test set at CVPR 2024.</p>
+        <div class="project-links">
+          <a href="https://openaccess.thecvf.com/content/CVPR2024W/DEF-AI-MIA/papers/Farag_EfficientNet-SAM_A_Novel_EffecientNet_with_Spatial_Attention_Mechanism_for_COVID-19_CVPRW_2024_paper.pdf" target="_blank" rel="noopener" aria-label="Read the EfficientNet-SAM paper"><svg aria-hidden="true"><use href="#doc"/></svg>Paper</a>
+          <a href="https://github.com/Ramy-Farag/covid-comp24" target="_blank" rel="noopener" aria-label="View EfficientNet-SAM code on GitHub"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></svg>Code</a>
+        </div>
+      </article>
+      <article>
+        <figure>
+          <div class="thumb"><img width="960" height="480" src="assets/leaf-veins.webp" alt="Illustration of a green leaf with its branching vein network highlighted in teal on the right" draggable="false"></div>
+          <figcaption>AI-generated illustration</figcaption>
+        </figure>
+        <span class="category">Machine learning</span>
+        <h3 class="work-title">Leaf vein segmentation with AdaptNet</h3>
+        <p>Our decoder combines deformable and atrous convolutions to trace fine veins in leaf images.</p>
+      </article>
+      <article>
+        <figure>
+          <div class="thumb"><img width="960" height="480" src="assets/arm.webp" alt="White robotic arm reaching for a cube" draggable="false"></div>
+          <figcaption>AI-generated illustration</figcaption>
+        </figure>
+        <span class="category">Robotics</span>
+        <h3 class="work-title">One model for many robot arms</h3>
+        <p>How can a robot infer joint angles for a target pose from a single example?</p>
+      </article>
+      <article>
+        <figure>
+          <div class="thumb"><img width="960" height="480" src="assets/fields.webp" alt="An erosion channel crossing rows of green crops" draggable="false"></div>
+          <figcaption>AI-generated illustration</figcaption>
+        </figure>
+        <span class="category">Vision–language models</span>
+        <h3 class="work-title">Mapping erosion from above</h3>
+        <p>We use aerial images and language prompts to detect gullies in farmland.</p>
+      </article>
+    </div>
     <article class="sampling">
       <img src="assets/sampling-grid.svg" width="660" height="244" draggable="false" alt="A fixed square grid samples across a diagonal band. An adaptive grid rotates and stretches so its nine points follow the band.">
       <div>
@@ -83,32 +125,6 @@
         <p>Our adaptive convolution outperforms state-of-the-art operators across three benchmarks while adding fewer parameters. With this layer, leading vision backbones surpass larger, top-performing models in object detection and segmentation.</p>
       </div>
     </article>
-    <div class="work">
-      <article>
-        <div class="thumb"><img width="960" height="480" src="assets/leaf-veins.webp" alt="Illustration of a green leaf with its branching vein network highlighted in teal on the right" draggable="false"></div>
-        <span class="category">Machine learning</span>
-        <h3 class="work-title">Leaf vein segmentation with AdaptNet</h3>
-        <p>Our decoder combines deformable and atrous convolutions to trace fine veins in leaf images.</p>
-      </article>
-      <article>
-        <div class="thumb"><img width="960" height="480" src="assets/arm.webp" alt="White robotic arm reaching for a cube" draggable="false"></div>
-        <span class="category">Robotics</span>
-        <h3 class="work-title">One model for many robot arms</h3>
-        <p>How can a robot infer joint angles for a target pose from a single example?</p>
-      </article>
-      <article>
-        <div class="thumb"><img width="960" height="480" src="assets/fields.webp" alt="An erosion channel crossing rows of green crops" draggable="false"></div>
-        <span class="category">Vision–language models</span>
-        <h3 class="work-title">Mapping erosion from above</h3>
-        <p>We use aerial images and language prompts to detect gullies in farmland.</p>
-      </article>
-      <article>
-        <div class="thumb"><img width="960" height="480" src="assets/lungs.webp" alt="Illustration of lungs and branching airways" draggable="false"></div>
-        <span class="category">Medical imaging</span>
-        <h3 class="work-title">COVID-19 detection in CT scans</h3>
-        <p>We built EfficientNet-SAM to detect COVID-19 by combining predictions across slices of a chest CT scan.</p>
-      </article>
-    </div>
   </section>
   <section class="wrap block" id="publications" aria-labelledby="pub-title">
     <div class="section-head"><h2 id="pub-title">Publications</h2><a class="text-link" href="https://scholar.google.com/citations?user=phTfJK4AAAAJ&amp;hl=en" target="_blank" rel="noopener"><svg><use href="#cap"/></svg>Google Scholar</a></div>
@@ -117,7 +133,7 @@
         <button data-topic="all" aria-pressed="true">All</button>
         <button data-topic="ml" aria-pressed="false">Machine learning</button>
         <button data-topic="robotics" aria-pressed="false">Robotics</button>
-        <button data-topic="medical" aria-pressed="false">Medical imaging</button>
+        <button data-topic="healthcare" aria-pressed="false">Healthcare</button>
       </div>
       <label class="search"><svg><use href="#search"/></svg><input id="query" type="search" placeholder="Search publications" aria-label="Search publications"></label>
     </div>
@@ -133,9 +149,10 @@
         <h3>Academic appointments</h3>
         <ol class="history">
           <li><span>Spring 2023 – Present</span><h4>Teaching Assistant</h4><p>University of Missouri, Columbia</p><p>I lead Real-Time Embedded Computing labs on scheduling, interprocess communication, and MQTT.</p></li>
-          <li><span>Aug 2021 – Present</span><h4>Research Assistant</h4><p>University of Missouri, Columbia</p><p>I work on robotic perception in the ViGIR Lab. In collaboration with the <em>Division of Plant Science &amp; Technology</em>, I develop machine learning models and algorithms that extract leaf traits from images.</p></li>
+          <li><span>Aug 2021 – Present</span><h4>Research Assistant</h4><p>University of Missouri, Columbia</p><p>In the ViGIR Lab, I work on medical imaging and robotic perception. I co-developed EfficientNet-SAM to detect COVID-19 in chest CT scans. In collaboration with the <em>Division of Plant Science &amp; Technology</em>, I develop machine learning models and algorithms that extract leaf traits from images.</p></li>
           <li><span>Jun 2015 – May 2021</span><h4>Teaching Assistant</h4><p>Helwan University, Cairo</p><p>I taught Thermodynamics and Introduction to Programming. Students I supervised chose one of several course projects, such as building a drawing robot or a self-balancing robot.</p></li>
-          <li><span>Nov 2017 – Mar 2018</span><h4>Visiting Researcher</h4><p>German University in Cairo</p><p>Haptic control of magnetic microparticles in the Medical Micro and Nano Robotics Laboratory.</p></li>
+          <li><span>Jan 2018 – Jan 2020</span><h4>Retinal Prosthesis Research</h4><p>Helwan University, Cairo</p><p>I designed a visible and infrared imaging system for retinal prostheses. With researchers at Newcastle University, I contributed to a <a href="https://doi.org/10.1088/1741-2552/abaf2e" target="_blank" rel="noopener">method for wirelessly transmitting compressed video</a> to implantable optogenetic visual prostheses.</p></li>
+          <li><span>Nov 2017 – Mar 2018</span><h4>Visiting Researcher</h4><p>German University in Cairo</p><p>In the Medical Micro and Nano Robotics Laboratory, I built a haptic system to steer microparticles for potential drug delivery.</p></li>
         </ol>
       </div>
       <div>
@@ -152,7 +169,7 @@
   </section>
   <section class="contact" id="contact" aria-labelledby="contact-title">
     <div class="wrap">
-      <div><h2 id="contact-title">Get in touch</h2><p>I’m interested in full-time research roles and collaborations in machine learning and robotics.</p></div>
+      <div><h2 id="contact-title">Get in touch</h2><p>I’m interested in full-time research roles and collaborations in machine learning and healthcare.</p></div>
       <div class="contact-info">
         <div class="mail-row"><a href="mailto:rmf3mc@umsystem.edu">rmf3mc@umsystem.edu</a><button id="copy-email" class="icon-btn" aria-label="Copy email address" title="Copy email address"><svg><use href="#copy"/></svg></button></div>
         <div class="inline-links"><a href="https://scholar.google.com/citations?user=phTfJK4AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a><a href="https://www.linkedin.com/in/ramy-farag" target="_blank" rel="noopener">LinkedIn</a><a href="cv.html">View CV</a><a href="Ramy-Farag-CV.pdf" download>Download CV</a></div>

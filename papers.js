@@ -52,7 +52,7 @@ const papers = [
     venue:"IEEE IJCNN",book:"International Joint Conference on Neural Networks",doi:"10.1109/IJCNN60899.2024.10651093",pages:"1--6"
   },
   {
-    id:"sam",year:2024,key:"farag2024efficientnet",topics:["medical","ml"],
+    id:"sam",year:2024,key:"farag2024efficientnet",topics:["healthcare","ml"],
     title:"EfficientNet-SAM: A Novel EffecientNet with Spatial Attention Mechanism for COVID-19 Detection in Pulmonary CT Scans",
     authors:"Ramy Farag;Parth Upadhay;Jacket Demby's;Yixiang Gao;Katherin Garces Montoya;Seyed Mohamad Ali Tousi;Gbenga Omotara;Guilherme N. DeSouza",
     venue:"CVPR Workshops · DEF-AI-MIA",book:cvprw,pages:"5200--5206",doi:"10.1109/CVPRW63382.2024.00528",
@@ -66,7 +66,14 @@ const papers = [
     venue:"Robotics and Autonomous Systems",book:"Robotics and Autonomous Systems",vol:"145",pages:"103847",doi:"10.1016/j.robot.2021.103847"
   },
   {
-    id:"haptic",year:2020,key:"farag2020trajectory",topics:["robotics"],
+    id:"prostheses",year:2020,key:"hou2020scalable",topics:["healthcare"],type:"article",
+    title:"A scalable data transmission scheme for implantable optogenetic visual prostheses",
+    authors:"Zhenyang Hou;Walid Al-Atabany;Ramy Farag;Quoc C. Vuong;Andrey Mokhov;Patrick Degenaar",
+    venue:"Journal of Neural Engineering",book:"Journal of Neural Engineering",vol:"17",issue:"5",pages:"055001",doi:"10.1088/1741-2552/abaf2e",
+    heading:"Retinal prostheses",area:"Biomedical engineering"
+  },
+  {
+    id:"haptic",year:2020,key:"farag2020trajectory",topics:["healthcare","robotics"],
     title:"Real-Time Trajectory Control of Potential Drug Carrier Using Pantograph “Experimental Study”",
     authors:"Ramy M. A. Farag;Ibrahim M. Badawy;Fady Magdy;Zakaria Mahmoud;Mohamed Sallam",
     venue:"AISI",book:"Proceedings of the International Conference on Advanced Intelligent Systems and Informatics 2020",pages:"305--313",doi:"10.1007/978-3-030-58669-0_28"

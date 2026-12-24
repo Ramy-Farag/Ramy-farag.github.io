@@ -79,7 +79,7 @@ dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
 function paperUrl(p){return p.link||'https://doi.org/'+p.doi}
 $('#credits').onclick=()=>{
   panel('Image credits','About the illustrations');
-  body.append(tag('p','','The leaf, robotic arm, farmland, and lungs are AI-generated illustrations. They represent research topics and are separate from the data used in the studies.'),tag('p','','The vein map illustrates local contrast in the leaf image. It is independent of the AdaptNet model. For the original datasets, methods, and results, see each linked publication.'));
+  body.append(tag('p','','The lungs, leaf, robotic arm, and farmland are AI-generated illustrations. They represent research topics and are separate from the data used in the studies.'),tag('p','','The vein map illustrates local contrast in the leaf image. It is independent of the AdaptNet model. For the original datasets, methods, and results, see each linked publication.'));
 };
 function bibtex(p){
   const fields={title:'{'+p.title+'}',author:p.authors.split(';').join(' and ')};
@@ -87,6 +87,7 @@ function bibtex(p){
   else fields[p.type==='article'?'journal':p.type==='misc'?'howpublished':'booktitle']=p.book;
   fields.year=p.year;
   if(p.vol)fields.volume=p.vol;
+  if(p.issue)fields.number=p.issue;
   if(p.pages)fields.pages=p.pages;
   if(p.doi)fields.doi=p.doi;
   else fields.url=p.link.split('#')[0];
@@ -144,7 +145,7 @@ function render(){
   const words=query.value.trim().toLowerCase().split(/\s+/);
   const results=papers.filter(p=>{
     if(topic!=='all'&&!p.topics.includes(topic))return false;
-    const haystack=[p.id,p.authors,p.title,p.venue,p.year,p.doi,p.book,p.heading,p.area,...p.topics,p.topics.includes('medical')?'medical imaging':'',p.topics.includes('ml')?'machine learning':''].join(' ').toLowerCase().replace(/[-–]/g,' ');
+    const haystack=[p.id,p.authors,p.title,p.venue,p.year,p.doi,p.book,p.heading,p.area,...p.topics,p.id==='haptic'?'drug delivery microrobotics':'',p.topics.includes('ml')?'machine learning':''].join(' ').toLowerCase().replace(/[-–]/g,' ');
     return words.every(w=>haystack.includes(w.replace(/[-–]/g,' ')));
   });
   const subset=expand?results:results.slice(0,pageSize);
