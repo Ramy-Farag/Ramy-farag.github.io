@@ -36,6 +36,8 @@ ul+.role{margin-top:1.65rem}
 .entries{list-style:none;margin:0;padding:0}
 .entries li{padding:0}
 .entries li+li{margin-top:1.28rem}
+#publications-title{margin-bottom:.55rem}
+.pub-summary{margin-bottom:1.25rem;break-after:avoid}
 .paper-details span{font-size:.945rem}
 .pubs a{display:inline-block;line-height:1.53;margin-top:.18rem}
 dl,dd{margin:0}
