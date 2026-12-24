@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Ramy Farag — Curriculum Vitae</title>
-  <meta name="description" content="Ramy Farag’s CV covers his research in machine learning and healthcare, publications, teaching, education, and professional service.">
-  <meta property="og:title" content="Ramy Farag — CV in Machine Learning &amp; Healthcare">
-  <meta property="og:description" content="Research in chest CT analysis, visual prostheses, drug delivery, and efficient machine learning models.">
+  <title>Ramy Farag — Machine Learning Research CV</title>
+  <meta name="description" content="Ramy Farag’s CV includes his machine learning research, technical skills, publications, education, and teaching experience.">
+  <meta property="og:title" content="Ramy Farag — Machine Learning Research CV">
+  <meta property="og:description" content="Explore Ramy Farag’s work on efficient deep learning, optimization, and weak supervision. View his publications and download his CV.">
   <link rel="icon" href="assets/rf.svg">
   <link rel="alternate" type="application/pdf" href="Ramy-Farag-CV.pdf" title="Ramy Farag’s CV (PDF)">
   <link rel="stylesheet" href="style.css?v=5">
-  <link rel="stylesheet" href="cv.css?v=4">
+  <link rel="stylesheet" href="cv.css?v=5">
   <script>try{if(localStorage.getItem('rf-theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
 </head>
 <body id="top">
@@ -32,20 +32,20 @@
   <div class="cv-intro">
     <p class="kicker">Curriculum vitae</p>
     <h1>Ramy Farag</h1>
+    <p class="credential">PhD candidate in Computer Engineering, University of Missouri (expected July 2027)</p>
     <div class="cv-contact">
         <span>Columbia, MO</span>
         <a href="mailto:rmf3mc@umsystem.edu">rmf3mc@umsystem.edu</a>
         <a href="https://www.linkedin.com/in/ramy-farag">LinkedIn</a>
         <a href="https://scholar.google.com/citations?user=phTfJK4AAAAJ&amp;hl=en">Google Scholar</a>
     </div>
-    <p class="summary">Computer Engineering PhD candidate at the University of Missouri (expected graduation July 2027). I build efficient segmentation and detection models. My medical work covers chest CT, visual prostheses, and drug-delivery microrobotics. Seeking a full-time machine learning research role in healthcare.</p>
+    <p class="summary">I build efficient deep learning models, with experience in optimization, weak supervision, and multi-GPU training. Seeking a full-time machine learning research role.</p>
   </div>
   <aside>
     <div class="toc" role="navigation" aria-label="CV sections">
       <p class="eyebrow">On this page</p>
       <div class="toc-links">
-        <a href="#research">Healthcare research experience</a>
-        <a href="#additional">Additional research</a>
+        <a href="#research">Research experience</a>
         <a href="#skills">Technical skills</a>
         <a href="#publications">Selected publications</a>
         <a href="#education">Education</a>
@@ -56,9 +56,19 @@
   </aside>
   <div class="cv-sections">
     <section id="research" aria-labelledby="research-title">
-      <h2 id="research-title">Healthcare research experience</h2>
-      <div class="role"><h3>Research Assistant, University of Missouri</h3><span>Aug 2021 – Present</span></div>
+      <h2 id="research-title">Research experience</h2>
+      <div class="role" id="additional"><h3>Research Assistant, University of Missouri</h3><span>Aug 2021 – Present</span></div>
       <p class="place">Vision-Guided and Intelligent Robotics Laboratory (ViGIR), Columbia, MO</p>
+      <ul>
+        <li>Developed a <strong>convolution layer</strong> that shifts and stretches its sampling grid as a unit. It outperformed DCNv2 on object detection and segmentation while adding fewer parameters.</li>
+        <li>Built <strong>XMNet</strong> for fine-grained classification and segmentation using multi-scale attention and an Optuna-tuned XGBoost classifier. Outperformed InternImage by up to <strong>7.3 mIoU points</strong> on leaf vein segmentation.</li>
+        <li>Co-developed a <strong>weak supervision</strong> method using labels from seven vision-language models on Hateful Memes.</li>
+      </ul>
+      <div class="role"><h3>Optimization Research, Cairo University</h3></div>
+      <ul>
+        <li>Developed <strong>Hyper Particle Scouts Optimization</strong> for camera-robot calibration, outperforming PSO and a GA.</li>
+      </ul>
+      <div class="role"><h3>Medical Imaging, University of Missouri</h3></div>
       <ul>
         <li>Co-developed <strong>EfficientNet-SAM</strong>, a spatial attention model for COVID-19 detection in chest CT scans. Our team placed <strong>5th of 12 submitting teams</strong> on the official COV19D test set with <strong>93.63% macro-F1</strong> (winner: 94.89%).</li>
         <li>Streamlined the pipeline by using spatial attention instead of a separate lung-segmentation model. Trained on less than half the data the first-place team used.</li>
@@ -73,30 +83,16 @@
       <ul>
         <li>Built a haptic teleoperation system to steer microparticles for potential drug delivery. Electromagnets and microscope feedback kept the maximum settling error <strong>below 8 μm</strong> in water (<a href="https://doi.org/10.1007/978-3-030-58669-0_28">AISI 2020</a>).</li>
       </ul>
-    </section>
-    <section id="additional" aria-labelledby="additional-title">
-      <h2 id="additional-title">Additional research</h2>
-      <div class="role"><h3>University of Missouri</h3></div>
-      <h4>Image segmentation, detection, and classification</h4>
+      <div class="role"><h3>Image Segmentation and Robotics, University of Missouri</h3></div>
       <ul>
-        <li>Developed a <strong>convolution layer</strong> that shifts and stretches its sampling grid as a unit. It outperformed DCNv2 on object detection and segmentation while adding fewer parameters.</li>
         <li>Used neural architecture search to design <strong>AdaptNet</strong>, a leaf vein segmentation decoder. Across three datasets, it achieved <strong>82.46% mIoU</strong>, outperforming DPT with DINOv2 and DINOv3 encoders as well as ConvNeXt-UPerNet. It used 74M parameters, compared with 155M for the DenseNet161 U-Net baseline.</li>
-        <li>Built <strong>XMNet</strong> for fine-grained classification and segmentation using multi-scale attention and an Optuna-tuned XGBoost classifier. Outperformed InternImage by up to <strong>7.3 mIoU points</strong> on leaf vein segmentation.</li>
         <li>Collaborate with the <em>Division of Plant Science &amp; Technology</em> on models that extract leaf traits from images.</li>
-      </ul>
-      <h4>Vision-language models</h4>
-      <ul>
-        <li>Co-developed a <strong>weak supervision</strong> method using labels from seven vision-language models on Hateful Memes.</li>
-      </ul>
-      <h4>Robotic perception and control</h4>
-      <ul>
         <li>Co-authored <a href="https://arxiv.org/abs/2511.14970">EGSA-PT</a> on transparent object segmentation and depth estimation from a single image.</li>
         <li>Co-authored an <strong>inverse kinematics</strong> study of <strong>20 robot arms</strong> with errors below 1 mm and 1° on unseen arms.</li>
       </ul>
-      <div class="role"><h3>Cairo University</h3></div>
+      <div class="role"><h3>3D Pose Estimation, Cairo University</h3></div>
       <ul>
         <li>Built a neural network that estimates <strong>6-DoF object poses</strong> for robotic grasping from four object corners in each of two uncalibrated camera views (<a href="https://doi.org/10.1016/j.robot.2021.103847">Robotics and Autonomous Systems, 2021</a>).</li>
-        <li>Developed <strong>Hyper Particle Scouts Optimization</strong> for camera-robot calibration, outperforming PSO and a GA.</li>
       </ul>
     </section>
     <section id="skills" aria-labelledby="skills-title">

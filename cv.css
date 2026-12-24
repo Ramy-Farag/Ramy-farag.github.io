@@ -9,6 +9,7 @@
 }
 .cv-intro{grid-area:intro;padding-block:clamp(2.6rem,5vw,4rem) 2.5rem}
 .cv-intro h1{margin:.12em 0 .2em}
+.credential{color:var(--ink);font-size:1.06rem;line-height:1.55;margin-bottom:.55rem;text-wrap:pretty}
 .cv-contact{display:flex;align-items:baseline;flex-wrap:wrap;gap:.25rem 1.35rem;font-size:1rem}
 .cv-contact span,.place,.paper-details span{color:var(--secondary)}
 .cv-contact a,.cv-sections a{color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:color-mix(in srgb,var(--accent) 45%,transparent);text-underline-offset:.21em}
@@ -70,7 +71,7 @@ footer.cv-wrap{display:flex;gap:1rem;justify-content:space-between;border-top:1p
   dl div{grid-template-columns:1fr}
   .toc-links{display:grid;grid-template-columns:1fr 1fr;gap:.38rem .7rem}
   .toc-links a{font-size:.93rem;padding-block:.3rem}
-  .toc-links a:last-child{grid-column:1/-1}
+  .toc-links a:last-child:nth-child(odd){grid-column:1/-1}
   .pubs a{margin-top:.4rem}
 }
 @media(max-width:380px){
@@ -84,7 +85,7 @@ footer.cv-wrap{display:flex;gap:1rem;justify-content:space-between;border-top:1p
   .site-header,aside,footer.cv-wrap,.skip{display:none}
   .cv-grid{display:block;width:100%}
   .cv-intro,.cv-sections section{padding-block:1rem}
-  .cv-sections,.summary{font-size:10.5pt;line-height:1.38}
+  .cv-sections,.summary,.credential{font-size:10.5pt;line-height:1.38}
   h1,h2,h3,h4,.role,.place{break-after:avoid}
   h2{font-size:19pt;margin-bottom:.6rem}
   h3{font-size:12pt}
