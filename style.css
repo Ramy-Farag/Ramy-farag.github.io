@@ -116,7 +116,7 @@ nav a[aria-current]::after,nav a:hover::after{transform:scaleX(1)}
 .project-links a:hover{text-decoration:underline;text-underline-offset:.21em}
 .project-links svg{width:1.07rem;height:1.07rem}
 /* Static research diagram */
-.sampling{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(1.5rem,3vw,2.8rem);margin-top:clamp(2rem,3vw,2.6rem);padding-top:clamp(1.7rem,2.6vw,2.35rem);border-top:1px solid var(--border)}
+.sampling{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(1.5rem,3vw,2.8rem);margin-bottom:clamp(2rem,3vw,2.6rem);padding-bottom:clamp(1.7rem,2.6vw,2.35rem);border-bottom:1px solid var(--border)}
 .sampling img{width:100%;height:auto;display:block;border-radius:13px;pointer-events:none;user-select:none}
 .sampling .category{margin-top:0}
 .sampling .work-title{font-size:clamp(1.65rem,2.35vw,2rem);min-height:0}
@@ -126,7 +126,7 @@ nav a[aria-current]::after,nav a:hover::after{transform:scaleX(1)}
   .sampling img{max-width:660px;margin-inline:auto}
 }
 @media(max-width:590px){
-  .sampling{gap:.95rem;margin-top:2.2rem}
+  .sampling{gap:.95rem;margin-bottom:2.2rem}
   .sampling .work-title{font-size:1.55rem}
   .sampling p{margin-top:.38rem}
 }

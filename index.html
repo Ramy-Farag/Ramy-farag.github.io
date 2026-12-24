@@ -12,7 +12,7 @@
   <link rel="icon" href="assets/rf.svg">
   <link rel="preload" href="fonts/fraunces.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="fonts/dm.woff" as="font" type="font/woff" crossorigin>
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="stylesheet" href="style.css?v=5">
   <script>try{if(localStorage.getItem('rf-theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Ramy Farag","jobTitle":"PhD Candidate in Computer Engineering","affiliation":{"@type":"CollegeOrUniversity","name":"University of Missouri"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Cairo University"},{"@type":"CollegeOrUniversity","name":"Helwan University"}],"sameAs":["https://scholar.google.com/citations?user=phTfJK4AAAAJ","https://www.linkedin.com/in/ramy-farag"],"knowsAbout":["Machine learning","Healthcare","Medical imaging","Image segmentation","Vision–language models"]}</script>
   <script defer src="papers.js?v=4"></script>
@@ -75,6 +75,14 @@
   </section>
   <section class="wrap block" id="research" aria-labelledby="research-title">
     <div class="section-head"><h2 id="research-title">Research highlights</h2><a class="text-link" href="#publications"><svg><use href="#books"/></svg>View publications</a></div>
+    <article class="sampling">
+      <img src="assets/sampling-grid.svg" width="660" height="244" draggable="false" alt="A fixed square grid samples across a diagonal band. An adaptive grid rotates and stretches so its nine points follow the band.">
+      <div>
+        <span class="category">Neural network design</span>
+        <h3 class="work-title">Learning where to sample</h3>
+        <p>Our adaptive convolution outperforms state-of-the-art operators across three benchmarks while adding fewer parameters. With this layer, leading vision backbones surpass larger, top-performing models in object detection and segmentation.</p>
+      </div>
+    </article>
     <div class="work">
       <article>
         <figure>
@@ -117,14 +125,6 @@
         <p>We use aerial images and language prompts to detect gullies in farmland.</p>
       </article>
     </div>
-    <article class="sampling">
-      <img src="assets/sampling-grid.svg" width="660" height="244" draggable="false" alt="A fixed square grid samples across a diagonal band. An adaptive grid rotates and stretches so its nine points follow the band.">
-      <div>
-        <span class="category">Neural network design</span>
-        <h3 class="work-title">Learning where to sample</h3>
-        <p>Our adaptive convolution outperforms state-of-the-art operators across three benchmarks while adding fewer parameters. With this layer, leading vision backbones surpass larger, top-performing models in object detection and segmentation.</p>
-      </div>
-    </article>
   </section>
   <section class="wrap block" id="publications" aria-labelledby="pub-title">
     <div class="section-head"><h2 id="pub-title">Publications</h2><a class="text-link" href="https://scholar.google.com/citations?user=phTfJK4AAAAJ&amp;hl=en" target="_blank" rel="noopener"><svg><use href="#cap"/></svg>Google Scholar</a></div>
